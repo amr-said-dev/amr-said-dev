@@ -20,4 +20,4 @@ I build responsive interfaces with **HTML, CSS and vanilla JavaScript**, and I a
 
 ### Reach me
 
-- LinkedIn: https://www.linkedin.com/in/amr-said-05551839a
+- LinkedIn: https://www.linkedin.com/in/amr-said-dev
